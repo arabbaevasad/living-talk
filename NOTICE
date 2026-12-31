@@ -1,0 +1,7 @@
+Not friends, enemies: living talk
+
+program/meaning.gguf is a LoRA adapter for Gemma 4 E2B by Google DeepMind (Apache License 2.0). It was trained for this mod and changes nothing but the way the model recognises what a player means.
+
+Downloaded at the first start, not part of this repository:
+- Gemma 4 E2B, GGUF files by Unsloth, Apache License 2.0
+- llama.cpp by ggml.org, MIT License

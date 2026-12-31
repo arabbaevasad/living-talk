@@ -1,0 +1,23 @@
+# Packs the program into living-talk-program.zip and publishes it when a version tag is pushed.
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pack and publish
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference = "Stop"
+          New-Item -ItemType Directory living-talk-program | Out-Null
+          Copy-Item program/*, README.md, LICENSE, NOTICE living-talk-program
+          Compress-Archive living-talk-program living-talk-program.zip
+          gh release create $env:GITHUB_REF_NAME living-talk-program.zip --title "Living talk $env:GITHUB_REF_NAME" --notes-file release_notes.md
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
