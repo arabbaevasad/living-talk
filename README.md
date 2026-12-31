@@ -8,7 +8,7 @@ A small language model runs on your own computer. Nothing you type leaves it.
 
 ## Setting it up
 
-1. Subscribe to the mod and to the add-on in the Steam Workshop and turn both on.
+1. Subscribe to the mod and to [the add-on](https://steamcommunity.com/sharedfiles/filedetails/?id=3867256593) in the Steam Workshop and turn both on.
 2. Download `living-talk-program.zip` from the [latest release](../../releases/latest) and unpack it anywhere.
 3. Double-click `start.bat`. Windows may say that it doesn't know the publisher. That's true, the file isn't signed; the whole program is in `mind.ps1`, and you can read it first.
 4. The first time it asks whether it may download the model (3.1 GB) and the program that runs it (31 MB). Both come from their official pages, and their checksums are compared.
@@ -58,7 +58,7 @@ Apache License 2.0. Gemma 4 E2B by Google DeepMind (Apache 2.0), GGUF by Unsloth
 
 ### Как настроить
 
-1. Подпишись на мод и на дополнение в Мастерской Steam и включи оба.
+1. Подпишись на мод и на [дополнение](https://steamcommunity.com/sharedfiles/filedetails/?id=3867256593) в Мастерской Steam и включи оба.
 2. Скачай `living-talk-program.zip` из [последнего выпуска](../../releases/latest) и распакуй куда угодно.
 3. Запусти `start.bat`. Windows может сказать, что издатель неизвестен. Это правда, подписи у файла нет. Вся программа лежит в `mind.ps1`, её можно сначала прочитать.
 4. В первый раз она спросит, можно ли скачать модель (3,1 ГБ) и программу, которая её запускает (31 МБ). Всё берётся с официальных страниц, контрольные суммы сверяются.
